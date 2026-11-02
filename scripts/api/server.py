@@ -397,6 +397,8 @@ async def startup_event():
 
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     print("\nAIN v1.2 API")
     print("Docs: http://localhost:8000/docs")
     uvicorn.run(app, host="0.0.0.0", port=8000, log_level="info")
